@@ -13,7 +13,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Opens at `http://localhost:8501`. Log in with a demo account (shown on the login screen:
+Opens at `[🚀 Launch HydroGuard](https://hydroguard-real-time-flood-prediction-and-safe-route-navigatio.streamlit.app/)`. Log in with a demo account (shown on the login screen:
 `admin` / `flood2026` or `responder` / `kolkata123`) — this is a prototype login gate, **not**
 production-grade auth (see `auth.py`).
 
